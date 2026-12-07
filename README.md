@@ -1,9 +1,7 @@
 <img src="./banner.jpg" alt="Hi, I'm Bekzhan Zaiyr, Full-Stack Developer" width="100%" />
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1200&color=F2B866&center=true&vCenter=true&width=620&lines=Full-Stack+Developer+from+Astana+%F0%9F%87%B0%F0%9F%87%BF;Go+%E2%80%A2+Python+%E2%80%A2+React+%E2%80%A2+TypeScript;I+turned+my+portfolio+into+a+pixel+RPG+village+%F0%9F%8F%A1;Chess+openings+trainer+with+Stockfish+%E2%99%9E" alt="Typing intro" />
-  </a>
+  <img src="./typing.svg" alt="Full-Stack Developer from Astana · Go, Python, React, TypeScript · Portfolio as a pixel RPG village · Chess openings trainer with Stockfish" width="100%" />
 </p>
 
 ## 👋 Hi there
