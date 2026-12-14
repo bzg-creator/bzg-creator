@@ -16,10 +16,15 @@ I'm **Bekzhan**, a full-stack developer from Astana, Kazakhstan. I build a produ
 
 ## 🚀 Featured projects
 
+<p>
+  <a href="https://bekzhan-portfolio.vercel.app"><img src="https://img.shields.io/badge/▶_Play_the_portfolio-bekzhan--portfolio.vercel.app-8B3FD9?style=for-the-badge" alt="Play the portfolio" /></a>
+  <a href="https://chess-trainer-1rns.onrender.com"><img src="https://img.shields.io/badge/♞_Chess_trainer-live_on_Render-2EAD33?style=for-the-badge" alt="Chess trainer" /></a>
+</p>
+
 | Project | What it is | Stack |
 | --- | --- | --- |
-| 🏡 [**rpg-portfolio**](https://github.com/bzg-creator/rpg-portfolio) | Portfolio as a top-down pixel RPG. A 3D desk with a laptop, the camera flies to the screen, and you step into the village | React · TypeScript · Phaser · three.js |
-| ♞ [**chess-trainer**](https://github.com/bzg-creator/chess-trainer) | Learn openings branch by branch, train against varied bot replies, play the position out with Stockfish | React · TypeScript · chess.js · Stockfish · Express · SQLite |
+| 🏡 [**rpg-portfolio**](https://github.com/bzg-creator/rpg-portfolio) · [live](https://bekzhan-portfolio.vercel.app) | Portfolio as a top-down pixel RPG. A 3D desk with a laptop, the camera flies to the screen, and you step into the village | React · TypeScript · Phaser · three.js |
+| ♞ [**chess-trainer**](https://github.com/bzg-creator/chess-trainer) · [live](https://chess-trainer-1rns.onrender.com) | Learn openings branch by branch, train against varied bot replies, play the position out with Stockfish | React · TypeScript · chess.js · Stockfish · Express · SQLite |
 | 💸 **FinTech Expense Analyser** | Transactions in one view, spending forecast with ARIMA, LSTM and Prophet, LLM explains where the money goes | Python · FastAPI · PostgreSQL · scikit-learn |
 | 🚕 **Taxi Booking Platform** | Client, driver and admin roles, orders on a map, Telegram bot | FastAPI · PostgreSQL · Aiogram 3 · React · Leaflet |
 
