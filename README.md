@@ -12,6 +12,7 @@ I'm **Bekzhan**, a full-stack developer from Astana, Kazakhstan. I build a produ
 - 🎯 Cut false sanctions-screening matches from **194 to 17** with a new name-matching approach
 - 🎮 Turned my portfolio into a **pixel RPG village**: walk into buildings to see the projects
 - ♞ Built a **chess openings trainer**: openings, gambits and defenses, a bot with different replies, Stockfish
+- ☕ Opened a **coffee shop** inside the portfolio: a 3D globe of coffee farms and a photoreal brewing scene driven by the recipe timer
 - 🌱 Learning: cloud at scale, ML and clean architecture in Go
 
 ## 🚀 Featured projects
@@ -19,14 +20,25 @@ I'm **Bekzhan**, a full-stack developer from Astana, Kazakhstan. I build a produ
 <p>
   <a href="https://bekzhan-portfolio.vercel.app"><img src="https://img.shields.io/badge/▶_Play_the_portfolio-bekzhan--portfolio.vercel.app-8B3FD9?style=for-the-badge" alt="Play the portfolio" /></a>
   <a href="https://chess-trainer-1rns.onrender.com"><img src="https://img.shields.io/badge/♞_Chess_trainer-live_on_Render-2EAD33?style=for-the-badge" alt="Chess trainer" /></a>
+  <a href="https://bekzhan-portfolio.vercel.app/#coffee"><img src="https://img.shields.io/badge/☕_Coffee_shop-globe_and_brewing-B5651D?style=for-the-badge" alt="Coffee shop" /></a>
 </p>
 
 | Project | What it is | Stack |
 | --- | --- | --- |
 | 🏡 [**rpg-portfolio**](https://github.com/bzg-creator/rpg-portfolio) · [live](https://bekzhan-portfolio.vercel.app) | Portfolio as a top-down pixel RPG. A 3D desk with a laptop, the camera flies to the screen, and you step into the village | React · TypeScript · Phaser · three.js |
 | ♞ [**chess-trainer**](https://github.com/bzg-creator/chess-trainer) · [live](https://chess-trainer-1rns.onrender.com) | Learn openings branch by branch, train against varied bot replies, play the position out with Stockfish | React · TypeScript · chess.js · Stockfish · Express · SQLite |
+| ☕ [**Coffee shop**](https://github.com/bzg-creator/rpg-portfolio/tree/main/src/coffee) · [live](https://bekzhan-portfolio.vercel.app/#coffee) | Pick one of 12 countries on a 3D globe, see the farm and where to order the beans in Kazakhstan, then brew along with a timer | React · TypeScript · three.js · Canvas · Blender |
 | 💸 **FinTech Expense Analyser** | Transactions in one view, spending forecast with ARIMA, LSTM and Prophet, LLM explains where the money goes | Python · FastAPI · PostgreSQL · scikit-learn |
 | 🚕 **Taxi Booking Platform** | Client, driver and admin roles, orders on a map, Telegram bot | FastAPI · PostgreSQL · Aiogram 3 · React · Leaflet |
+
+### ☕ Coffee shop
+
+<p align="center">
+  <a href="https://bekzhan-portfolio.vercel.app/#coffee"><img src="./globe.jpg" alt="3D globe with coffee countries and the route from Ethiopia to Kazakhstan" width="48%" /></a>
+  <a href="https://bekzhan-portfolio.vercel.app/#coffee"><img src="./coffee.gif" alt="V60 brewing: the kettle pours in steps, coffee fills the server, the scale shows time and grams" width="48%" /></a>
+</p>
+
+Three recipes: V60, French press and a cup. The gear is modelled and rendered in Blender, over 600 frames, and the recipe timer decides which of them you see.
 
 ## 🛠️ Tech stack
 
